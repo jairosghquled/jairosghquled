@@ -36,7 +36,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <!-- INTERESTS -->
 
 <p align="center">
-  <img src="./assets/decorations/raven.png" width="55">
+  <img src="exclaim.png" width="55">
   &nbsp;
   <b>INTERESTS</b>
 </p>
@@ -45,7 +45,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
 <tr>
 <td valign="top">
 
-<!-- Interest content will be added later -->
+Text text...
 
 </td>
 </tr>
@@ -57,7 +57,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <table width="280" border="1" cellspacing="0">
     <tr>
       <td height="110" align="center">
-        <!-- Extra content -->
+        Text...
         &nbsp;
       </td>
     </tr>
@@ -101,7 +101,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <table width="100%" border="1" cellspacing="0">
     <tr>
       <td height="85" align="center">
-        <!-- BYF content -->
+        Text...
         &nbsp;
       </td>
     </tr>
@@ -115,7 +115,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <table width="100%" border="1" cellspacing="0">
     <tr>
       <td height="85" align="center">
-        <!-- DNI content -->
+        Text...
         &nbsp;
       </td>
     </tr>
