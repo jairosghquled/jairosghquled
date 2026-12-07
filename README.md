@@ -13,7 +13,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
 <!-- ═══════════════ QUOTATION IMAGE ═══════════════ -->
 
 <p align="center">
-  <!-- quotation.png will go here -->
+  <img src="quotation.png" width="780">
 </p>
 
 <!-- ═══════════════ MAIN LAYOUT ═══════════════ -->
@@ -28,27 +28,28 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <table width="280" border="1" cellspacing="0">
     <tr>
       <td height="250" align="center" valign="middle">
-        <!-- portrait.png -->
-        &nbsp;
+        <img src="pfp.png" width="280">
       </td>
     </tr>
   </table>
 
   <!-- INTERESTS -->
-  <h3 align="center">INTERESTS</h3>
 
-  <table width="280" border="1" cellspacing="0">
-    <tr>
-      <td height="200" valign="top">
-        <!-- Interest content -->
-        &nbsp;
-      </td>
-    </tr>
-  </table>
+<p align="center">
+  <img src="./assets/decorations/raven.png" width="55">
+  &nbsp;
+  <b>INTERESTS</b>
+</p>
 
-  <p align="center">
-    <sub>scrollable ↑</sub>
-  </p>
+<table width="280" border="1" cellspacing="0" cellpadding="8">
+<tr>
+<td valign="top">
+
+<!-- Interest content will be added later -->
+
+</td>
+</tr>
+</table>
 
   <!-- EXTRA -->
   <h3>EXTRA</h3>
