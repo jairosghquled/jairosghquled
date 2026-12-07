@@ -43,9 +43,9 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
 
 <table width="280" border="1" cellspacing="0" cellpadding="8">
 <tr>
-<td valign="top">
+<td width="280" valign="top" align="center">
 
-Text text...
+Manga, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Colby, Analog Horror, Drawing, Writing, Science, Astronomy
 
 </td>
 </tr>
@@ -70,42 +70,45 @@ Text text...
   <!-- IDENTITY -->
   <div align="center">
     <img src="cat.png" width="55" align="left">
-    <h1><u>NAME</u></h1>
-    <p>Age · Pronouns · MBTI</p>
+    <h1><u>JAIRO</u></h1>
+    <p>16 · He/They · SP853 INTP</p>
   </div>
   
 <!-- SOCIAL LINKS -->
 <table width="100%" border="0" cellspacing="4">
   <tr>
-    <td align="center">SOCIAL</td>
+    <td align="center">
+      <a
+      href="https://discord.gg/4jRAYtQtvA">DISCORD</td>
     <td align="center">
       <img src="earbuds.png" width="55">
     </td>
-    <td align="center">SOCIAL</td>
+   <td align="center">
+      <a
+      href="https://open.spotify.com/playlist/5bKmkec38ZkQYSqG3hATFs?si=cb5ad128432740be">SPOTIFY</td>
     <td align="center">
       <img src="notebooks.png" width="55">
     </td>
-    <td align="center">SOCIAL</td>
+   <td align="center">
+      <a
+      href="https://www.tiktok.com/@jairosghquled?_r=1&_t=ZS-9C275w4QB41">TIKTOK</td>
   </tr>
 </table>
 
   <!-- THICK DIVIDER -->
   <table width="100%" border="0" cellspacing="0">
     <tr>
-      <img src="div.png" height="8">
+      <img src="div.png" width="410">
     </tr>
   </table>
 
-  <br>
-
   <!-- BYF -->
-  <h3>BYF</h3>
+  <h3> ★ BYF</h3>
 
   <table width="100%" border="1" cellspacing="0">
     <tr>
       <td height="85" align="center">
         Text...
-        &nbsp;
       </td>
     </tr>
   </table>
@@ -113,7 +116,7 @@ Text text...
   <br>
 
   <!-- DNI -->
-  <h3>DNI</h3>
+  <h3> ★ DNI</h3>
 
   <table width="100%" border="1" cellspacing="0">
     <tr>
