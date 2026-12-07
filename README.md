@@ -79,11 +79,11 @@ Text text...
   <tr>
     <td align="center">SOCIAL</td>
     <td align="center">
-      <img src="rose.png" width="40">
+      <img src="earbuds.png" width="55">
     </td>
     <td align="center">SOCIAL</td>
     <td align="center">
-      <img src="guitar.png" width="40">
+      <img src="notebooks.png" width="55">
     </td>
     <td align="center">SOCIAL</td>
   </tr>
@@ -92,7 +92,7 @@ Text text...
   <!-- THICK DIVIDER -->
   <table width="100%" border="0" cellspacing="0">
     <tr>
-      <td height="8" bgcolor="#777777"></td>
+      <img src="div.png" height="8">
     </tr>
   </table>
 
