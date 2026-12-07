@@ -36,7 +36,7 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <!-- INTERESTS -->
 
 <p align="center">
-  <img src="exclaim.png" width="55">
+  <img src="exclaim.png" width="35">
   &nbsp;
   <b>INTERESTS</b>
 </p>
@@ -67,24 +67,27 @@ Text text...
 
 <!-- RIGHT COLUMN -->
 <td width="450" valign="top">
-
   <!-- IDENTITY -->
-  <h1 align="center">NAME</h1>
-
-  <p align="center">
-    Age · Pronouns · MBTI
-  </p>
-
-  <!-- SOCIAL LINKS -->
-  <table width="100%" border="0" cellspacing="4">
-    <tr>
-      <td align="center">SOCIAL</td>
-      <td align="center">✦</td>
-      <td align="center">SOCIAL</td>
-      <td align="center">✦</td>
-      <td align="center">SOCIAL</td>
-    </tr>
-  </table>
+  <div align="center">
+    <img src="cat.png" width="55" align="left">
+    <h1><u>NAME</u></h1>
+    <p>Age · Pronouns · MBTI</p>
+  </div>
+  
+<!-- SOCIAL LINKS -->
+<table width="100%" border="0" cellspacing="4">
+  <tr>
+    <td align="center">SOCIAL</td>
+    <td align="center">
+      <img src="rose.png" width="40">
+    </td>
+    <td align="center">SOCIAL</td>
+    <td align="center">
+      <img src="guitar.png" width="40">
+    </td>
+    <td align="center">SOCIAL</td>
+  </tr>
+</table>
 
   <!-- THICK DIVIDER -->
   <table width="100%" border="0" cellspacing="0">
