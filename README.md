@@ -120,9 +120,8 @@ Manga, Hyperpop, Shoegaze, Music, Banana Fish, Sk8 the Infinity, Psychological H
 
   <table width="100%" border="1" cellspacing="0">
     <tr>
-      <td height="85" align="center">
-        Text...
-        &nbsp;
+      <td height="85" align="center" width="480">
+        basic dni criteria: heavily religious, is/used to be staff in DDS (Deep Dive Seals) or DSS (Deep Sea Seals) or support them, ableist, racist, homophobic, etc., if ur gonna tell me to boost your content if we aren't close, BELOW 13 or OVER 21, fujoshis/fudanshi/fujins, people that know me irl, ai "artists", darkshippers, ageplayers (age regressors are fine)
       </td>
     </tr>
   </table>
