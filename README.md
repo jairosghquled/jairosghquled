@@ -41,11 +41,11 @@ Am I familiar to you? Maybe this image on the right can jog your memory ... <str
   <b>INTERESTS</b>
 </p>
 
-<table width="280" border="1" cellspacing="0" cellpadding="8">
+<table width="320" border="1" cellspacing="0" cellpadding="8">
 <tr>
-<td width="280" valign="top" align="center">
+<td width="320" valign="top" align="center">
 
-Manga, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Colby, Analog Horror, Drawing, Writing, Science, Astronomy
+Manga, Hyperpop, Shoegaze, Music, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Colby, Analog Horror, Drawing, Writing, Science, Astronomy
 
 </td>
 </tr>
@@ -75,7 +75,7 @@ Manga, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Co
   </div>
   
 <!-- SOCIAL LINKS -->
-<table width="100%" border="0" cellspacing="4">
+<table width="100%" border="0" cellspacing="4" align="center">
   <tr>
     <td align="center">
       <a
@@ -98,12 +98,12 @@ Manga, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Co
   <!-- THICK DIVIDER -->
   <table width="100%" border="0" cellspacing="0">
     <tr>
-      <img src="div.png" width="410">
+      <img src="div.png" width="450">
     </tr>
   </table>
 
-  <!-- BYF -->
-  <h3> ★ BYF</h3>
+  <!-- BYI -->
+  <h3> ★ BYI</h3>
 
   <table width="100%" border="1" cellspacing="0">
     <tr>
@@ -133,7 +133,7 @@ Manga, Banana Fish, Sk8 the Infinity, Psychological Horror, Paranormal, Sam & Co
   <table width="100%" border="1" cellspacing="0">
     <tr>
       <td height="175" align="center">
-        <!-- feature.png -->
+        <img scr="feature.png" width="410">
         &nbsp;
       </td>
     </tr>
