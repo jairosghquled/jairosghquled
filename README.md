@@ -134,7 +134,6 @@ Manga, Hyperpop, Shoegaze, Music, Banana Fish, Sk8 the Infinity, Psychological H
     <tr>
       <td height="175" align="center">
         <img scr="feature.png" width="410">
-        &nbsp;
       </td>
     </tr>
   </table>
