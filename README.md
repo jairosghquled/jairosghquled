@@ -107,7 +107,7 @@ Manga, Hyperpop, Shoegaze, Music, Banana Fish, Sk8 the Infinity, Psychological H
 
   <table width="100%" border="1" cellspacing="0">
     <tr>
-      <td height="85" align="center" width="510">
+      <td height="85" align="center" width="450">
         i tend to leave people on read and mostly an avoidant attachment when it comes to people. i need tonetags sometimes. i have a <strong>suspected</strong> <a href="https://my.clevelandclinic.org/health/diseases/cluster-b-personality-disorders">cluster B personality disorder</a>, primarily <a href="https://en.wikipedia.org/wiki/Antisocial_personality_disorder">ASPD</a> and <a href="https://en.wikipedia.org/wiki/Narcissistic_personality_disorder">NPD</a>. i usually treat people with the same respect they give me. sometimes i can be caught up within my own head and disregard others without intending to. on the rare occasion, i make kms jokes but never kys jokes. (ex. ima end it, jumps off bridge, kill me bro etc.)
       </td>
     </tr>
